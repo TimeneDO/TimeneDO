@@ -1,4 +1,4 @@
-# Dynamicallyfe
+# emacs
 
 <img src="docs/flight_deck.jpg"/>
 
