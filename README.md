@@ -1,4 +1,4 @@
-# HamzaGhas
+# instapaper_pinboard
 
 <img src="docs/flight_deck.jpg"/>
 
