@@ -1,4 +1,4 @@
-# ESP32 GPS Altimeter Variometer
+# HamzaGhas
 
 <img src="docs/flight_deck.jpg"/>
 
